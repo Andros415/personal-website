@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Shadows+Into+Light&display=swap");
 @import url("https://fonts.googleapis.com/icon?family=Material+Icons+Outlined");
-@import url("https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css");
+@import url("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css");
 
 @tailwind base;
 @tailwind components;

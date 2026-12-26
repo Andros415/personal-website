@@ -1,7 +1,10 @@
 import React, { ReactElement } from "react";
 import profilePic from "../../static/aboutPic.jpg";
+import profilePicAlt from "../../static/aboutPicAlt.jpg";
 
 function About(): ReactElement {
+  const [imageSrc, setImageSrc] = React.useState(profilePicAlt);
+
   return (
     <div
       className="flex min-h-screen min-w-full scroll-mt-12 items-center justify-evenly"
@@ -10,8 +13,10 @@ function About(): ReactElement {
       <div className="hidden -rotate-3 drop-shadow-lg transition hover:rotate-0 hover:scale-105 lg:block">
         <img
           className="h-full rounded-3xl md:w-80 xl:w-96"
-          src={profilePic}
+          src={imageSrc}
           alt="Andrei Spatariu"
+          onMouseEnter={() => setImageSrc(profilePic)}
+          onMouseLeave={() => setImageSrc(profilePicAlt)}
         />
       </div>
       <div className="mb-6 max-w-mobile font-main text-slate-800 dark:text-white md:max-w-prose">
