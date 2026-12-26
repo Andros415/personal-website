@@ -11,7 +11,7 @@ function Experience(): ReactElement {
       <h1 className="text-center font-main text-5xl font-bold tracking-wider">
         Experience
       </h1>
-      <div className="m-4 grid gap-4 md:mx-10 lg:grid-cols-9">
+      <div className="m-4 pb-4 grid gap-4 md:mx-10 lg:grid-cols-11 overflow-x-auto">
         <TimelineItem
           company="NCR"
           position="Intern"
@@ -47,10 +47,17 @@ function Experience(): ReactElement {
         />
         <TimelineItem
           company="Cricket Wireless"
-          position="Software Engineer"
+          position="Lead Software Engineer"
           startYear="2022"
           isCurrentJob
-          gridPositionClasses="md:row-start-6 md:col-start-7 md:col-span-3"
+          gridPositionClasses="md:row-start-6 md:col-start-7 md:col-span-5"
+        />
+        <TimelineItem
+          company="Georgia Tech"
+          position="Graduate Student - Computer Science"
+          startYear="2025"
+          isCurrentJob
+          gridPositionClasses="md:row-start-7 md:col-start-9 md:col-span-3"
         />
       </div>
       <div className="space-y-6">
